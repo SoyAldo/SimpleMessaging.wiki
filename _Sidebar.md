@@ -1,4 +1,4 @@
-Main page
+[Main page](https://github.com/SoyAldo-Minecraft/SimpleMessaging/wiki)
 ## Setup
 * Installation
 * Configuration
